@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INKCLUB – Tattoo & Piercing Guarda</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #000;
+        color: #fff;
+        line-height: 1.6;
+    }
+
+    header {
+        background: #111;
+        padding: 40px 20px;
+        text-align: center;
+        border-bottom: 2px solid #b30000;
+    }
+
+    header h1 {
+        font-size: 42px;
+        margin: 0;
+        color: #b30000;
+        letter-spacing: 2px;
+    }
+
+    header p {
+        font-size: 18px;
+        margin-top: 10px;
+        color: #ccc;
+    }
+
+    section {
+        padding: 50px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        font-size: 32px;
+        color: #b30000;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+
+    .cta-btn {
+        display: inline-block;
+        padding: 12px 25px;
+        background: #b30000;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+
+    .services, .prices {
+        background: #111;
+        padding: 30px;
+        border-radius: 10px;
+        margin-top: 20px;
+        border: 1px solid #333;
+    }
+
+    footer {
+        background: #111;
+        padding: 30px 20px;
+        text-align: center;
+        border-top: 2px solid #b30000;
+        margin-top: 40px;
+    }
+
+    footer p {
+        margin: 5px 0;
+        color: #ccc;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>INKCLUB – Tattoo & Piercing</h1>
+    <p>Realismo, Minimalismo e Piercing Seguro em Guarda – Portugal</p>
+    <a class="cta-btn" href="https://wa.link/5mkc2z" target="_blank">Marcar Orçamento</a>
+</header>
+
+<section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>
+        O INKCLUB é um estúdio de tatuagem e piercing localizado no Garden Shopping, Loja 29, Guarda – Portugal.
+        Trabalhamos com realismo, tatuagens minimalistas, preto & cinza e piercings seguros com joias de titânio.
+        Seguimos normas rigorosas de higiene e cada projeto é feito com dedicação total.
+    </p>
+</section>
+
+<section id="portfolio">
+    <h2>Portfólio</h2>
+    <p>Conhece alguns dos nossos trabalhos em tatuagem e piercing. Cada peça é feita com técnica, cuidado e estilo.</p>
+    <p><strong>Categorias:</strong></p>
+    <ul>
+        <li>Tatuagens Realistas</li>
+        <li>Tatuagens Minimalistas</li>
+        <li>Piercings</li>
+    </ul>
+</section>
+
+<section id="servicos">
+    <h2>Serviços</h2>
+
+    <div class="services">
+        <p><strong>Tatuagem Realista</strong> — trabalhos detalhados, sombreados e com profundidade.</p>
+        <p><strong>Tatuagem Minimalista</strong> — linhas finas, símbolos e desenhos delicados.</p>
+        <p><strong>Preto & Cinza</strong> — contraste, textura e volume com técnica profissional.</p>
+        <p><strong>Piercing Seguro</strong> — joias em titânio, esterilização e aplicação precisa.</p>
+        <p><strong>Coberturas & Retoques</strong> — renovação de tatuagens antigas.</p>
+    </div>
+</section>
+
+<section id="precos">
+    <h2>Tabela de Preços</h2>
+
+    <div class="prices">
+        <p><strong>Tatuagens pequenas:</strong> desde 40€</p>
+        <p><strong>Tatuagens médias:</strong> desde 80€</p>
+        <p><strong>Realismo:</strong> sob orçamento</p>
+        <p><strong>Piercings:</strong></p>
+        <ul>
+            <li>Lóbulo: 20€</li>
+            <li>Cartilagem: 25€</li>
+            <li>Umbigo: 30€</li>
+            <li>Joias premium: sob consulta</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contactos">
+    <h2>Contactos</h2>
+    <p><strong>WhatsApp:</strong> <a href="https://wa.link/5mkc2z" target="_blank">wa.link/5mkc2z</a></p>
+    <p><strong>Instagram:</strong> @inkclub_pt</p>
+    <p><strong>Localização:</strong> Garden Shopping – Loja 29, Guarda</p>
+    <p><strong>Horário:</strong> Seg–Sáb: 10h às 19h | Dom: fechado</p>
+</section>
+
+<footer>
+    <p>INKCLUB – Tattoo & Piercing | Guarda – Portugal</p>
+    <p>© 2026 INKCLUB – Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
